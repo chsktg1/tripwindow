@@ -1,0 +1,1 @@
+{"description":"Flight price tracking and deal alert service with an event-driven core (append-only log, projector, deduped alert outbox, replay).","engines":{"node":">=20"},"name":"tripwindow","private":true,"scripts":{"start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
